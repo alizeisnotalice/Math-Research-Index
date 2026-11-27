@@ -16,7 +16,7 @@
 | 仓库 | 主要成果 |
 | --- | --- |
 | [中心立方体极大算子：高维下界](https://github.com/alizeisnotalice/centered-cube-lower-bounds) | 两篇弱型 (1,1) 下界论文：先得到 $\sqrt n/\log n$ 量级，再得到 $\sqrt n$ 量级。第二篇给出 $\liminf_{n\to\infty} C_n/\sqrt n \ge 87/(220\sqrt{58\pi})$。 |
-| [中心立方体极大算子：覆盖与高维上界](https://github.com/alizeisnotalice/centered-cube-covering-upper-bounds) | 覆盖法给出 $\log n\ge8192$ 时的显式上界 $C_n<n\log n-n\log\log n-\tfrac{47}{250}n$，并附有限维上界表及七维证书。 |
+| [中心立方体：覆盖上界](https://github.com/alizeisnotalice/centered-cube-covering-upper-bounds) | 充分大维数下，覆盖法给出 $C_n<n\log n$。 |
 | [中心立方体极大算子：三维与四维界](https://github.com/alizeisnotalice/centered-cube-dim-3-4) | 论文给出 $C_3<7.916$、$C_4<14.371$；仓库另附可复现的下界证书 $C_3>1.7941091664563071$、$C_4>1.90174261110095$。 |
 | [非中心强极大算子：端点常数](https://github.com/alizeisnotalice/strong-maximal-endpoint) | 对 $L(\log L)^{n-1}$ 端点常数，确定 $\log C_n$ 的线性主项及 $\sqrt{n\log n}$ 阶修正项，并给出更细的对数阶上下界。 |
 
