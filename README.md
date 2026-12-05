@@ -1,6 +1,6 @@
 # 数学研究仓库索引
 
-两个研究仓库、四个已公开的成果仓库。点名称即可进入对应仓库。
+两个研究仓库、五个已公开的成果仓库。点名称即可进入对应仓库。
 
 ## 进行中的研究
 
@@ -36,7 +36,7 @@
 
 ## 公开成果索引
 
-这里集中列出四个成果仓库。点仓库名即可查看论文、数据和复现说明。
+这里集中列出五个成果仓库。点仓库名即可查看论文、数据和复现说明。
 
 | 仓库 | 主要成果 |
 | --- | --- |
@@ -44,5 +44,6 @@
 | [中心立方体：覆盖上界](https://github.com/alizeisnotalice/centered-cube-covering-upper-bounds) | [已通过 Lean 核验](https://github.com/alizeisnotalice/centered-cube-covering-upper-bounds/tree/main/lean/verified/covering-eventual)：对充分大的正整数维数 $n$，覆盖法给出 $C_n<n\log n$；不声称该不等式对所有维数成立。 |
 | [中心立方体极大算子：三维与四维界](https://github.com/alizeisnotalice/centered-cube-dim-3-4) | 论文给出 $C_3<7.916$、$C_4<14.371$；仓库另附可复现的下界证书 $C_3>1.7941091664563071$、$C_4>1.90174261110095$。 |
 | [非中心强极大算子：端点常数](https://github.com/alizeisnotalice/strong-maximal-endpoint) | 对 $L(\log L)^{n-1}$ 端点常数，确定 $\log C_n$ 的线性主项及 $\sqrt{n\log n}$ 阶修正项，并给出更细的对数阶上下界。[Lean 证明](https://github.com/alizeisnotalice/strong-maximal-endpoint/blob/main/lean/endpoint-upper.md)核验对数阶上界，不包含下界，也没有确定精确系数。 |
+| [Wolff 边界熵的四阶变分](https://github.com/alizeisnotalice/wolff-quartic-lean) | 唐浩天、彭奕博、郑之浩。论文回答 Lewis–Verchota–Vogel 第 163 页的两项猜想：紧支光滑二次图形位移给出正反馈；线性图形存在三阶变分为零、四阶变分严格为负的紧支光滑中心奇对称速度。仓库附 Lean 4 证明；由图形算子结论转回移动域熵变分时，论文引用原文的形状微分公式。此结果不确定三维调和测度的最优维数。 |
 
 前三项的 $C_n$ 是中心立方体极大算子的最优弱型 (1,1) 常数；第四项讨论的是不同算子及不同的端点常数。
