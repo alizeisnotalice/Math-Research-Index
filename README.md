@@ -48,7 +48,6 @@
 | [ABG 第 4 题：三维布朗出界律的精确维数](https://github.com/alizeisnotalice/abg4-exact-dimension-lean) | 对指定六面构造及中心极点，Lean 证明首次出界分布的几乎处处局部维数和上 Hausdorff 维数同为 $2+21667200125/953884995657993$。这个值不是所有三维区域的最优维数。 |
 | [ABG 第 5 题：严格递增的 Wolff 超额](https://github.com/alizeisnotalice/abg5-growing-wolff-excess-lean) | 对每个 $n\ge3$，用同一递推构造有界连通域及极点，且逐维零截面与前一维域一致。Lean 证明各首出界分布的上 Hausdorff 维数减去 $n-1$ 后严格为正、逐维严格增加；并非全维度最优超额公式。 |
 | [TPZ v1.0：调和测度的余维](https://github.com/alizeisnotalice/tpz-harmonic-measure-lean) | 彭奕博、唐浩天、郑之浩。Lean 4 核验定理 1.1、1.2、推论 1.3：对 $n\ge3$，$b_n>(3-\sqrt{5})/2$，且 $b_n>1/(n-1)$；三维 $d_3\le202/81$。这里是普适上界及其复现源码，不是精确极值。 |
-
 | [热方程出界测度：一致维数亏量与显式下界](https://github.com/alizeisnotalice/caloric-measure-dimension) | 对每个空间维数 $n\ge1$，公开稿给出 $n+1+1/11655<d_{\mathrm{cal},n}\le n+4/3$。上界适用于任意开放时空域的有限首次出界测度；下界来自固定极点与有确定截止时间的 Cantor 障碍构造。仓库附解析证明补充和可复现计算，不含 Lean 形式化。 |
 
 前三项的 $C_n$ 是中心立方体极大算子的最优弱型 (1,1) 常数；第四项讨论的是不同算子及不同的端点常数。
