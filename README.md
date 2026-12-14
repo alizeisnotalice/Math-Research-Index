@@ -1,6 +1,6 @@
 # 数学研究仓库索引
 
-两个研究仓库、九个已公开的成果仓库。点名称即可进入对应仓库。
+两个研究仓库、十个已公开的成果仓库。点名称即可进入对应仓库。
 
 ## 进行中的研究
 
@@ -36,7 +36,7 @@
 
 ## 公开成果索引
 
-这里集中列出九个成果仓库。点仓库名即可查看论文、数据和复现说明。
+这里集中列出十个成果仓库。点仓库名即可查看论文、数据和复现说明。
 
 | 仓库 | 主要成果 |
 | --- | --- |
@@ -49,5 +49,6 @@
 | [ABG 第 5 题：严格递增的 Wolff 超额](https://github.com/alizeisnotalice/abg5-growing-wolff-excess-lean) | 对每个 $n\ge3$，用同一递推构造有界连通域及极点，且逐维零截面与前一维域一致。Lean 证明各首出界分布的上 Hausdorff 维数减去 $n-1$ 后严格为正、逐维严格增加；并非全维度最优超额公式。 |
 | [TPZ v1.0：调和测度的余维](https://github.com/alizeisnotalice/tpz-harmonic-measure-lean) | 彭奕博、唐浩天、郑之浩。Lean 4 核验定理 1.1、1.2、推论 1.3：对 $n\ge3$，$b_n>(3-\sqrt{5})/2$，且 $b_n>1/(n-1)$；三维 $d_3\le202/81$。这里是普适上界及其复现源码，不是精确极值。 |
 | [热方程出界测度：一致维数亏量与显式下界](https://github.com/alizeisnotalice/caloric-measure-dimension) | 彭奕博、唐浩天、郑之浩。每个空间维数 $n\ge1$，公开稿给出固定极点下界 $n+1+1/4170<d_{\mathrm{cal},n}$ 和任意开放时空域的普适上界 $d_{\mathrm{cal},n}\le n+4/3$。另有独立的有界连通域构造，在所有极点与两个时钟方向上给出 $n+1+1/26000$ 以上的下界。Lean 4 已核验定理 3（接触映射刚性）及部分辅助引理，首次出界维数界尚未完全形式化。 |
+| [四角 Cantor 集的 Favard 长度](https://github.com/alizeisnotalice/four-corner-favard-lean) | 彭奕博、唐浩天、郑之浩。[公开 Lean 源码](https://github.com/alizeisnotalice/four-corner-favard-lean/blob/8d365dbafa154e08b92c37f61758d6128f1f98c9/verification/Paper.lean#L88-L96)给出第 $n$ 级四角 Cantor 逼近集的平均正交投影长度 $F_n\sim \mathcal C\log n/n$，其中 $\mathcal C\approx4.90166748$。仓库记录了部分模块重放和基于预编译依赖的公理检查；全项目干净构建与完整重放尚未核实。 |
 
 前三项的 $C_n$ 是中心立方体极大算子的最优弱型 (1,1) 常数；第四项讨论的是不同算子及不同的端点常数。
